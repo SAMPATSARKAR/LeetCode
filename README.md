@@ -77,6 +77,7 @@
 | [0074-search-a-2d-matrix](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0085-maximal-rectangle) |
@@ -309,6 +310,7 @@
 | [0049-group-anagrams](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0067-add-binary) |
 | [0076-minimum-window-substring](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0242-valid-anagram](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
@@ -491,6 +493,7 @@
 | [0063-unique-paths-ii](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -508,6 +511,7 @@
 | [0051-n-queens](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0131-palindrome-partitioning) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/SAMPATSARKAR/LeetCode/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Design
@@ -635,6 +639,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0079-word-search) |
 | [0098-validate-binary-search-tree](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0101-symmetric-tree) |
