@@ -1,22 +1,19 @@
 class Solution {
 public:
     int maximumPopulation(vector<vector<int>>& logs) {
-        int n = logs.size();
-        vector<int> diff(2051,0);
-        for(int i=0;i<n;i++){
-            diff[logs[i][0]]++;
-            diff[logs[i][1]]--;
+        map<int,int> mpp;
+        for(auto x: logs){
+            mpp[x[0]]++;
+            mpp[x[1]]--;
         }
-        int maxOverlap=0;
-        int overlap=0;
-        int minYear=0;
-        for(int i=1950;i<=2050;i++){
-            overlap+=diff[i];
-            if(overlap>maxOverlap){
-                maxOverlap=overlap;
-                minYear=i;
+        int maxoverlap=0,overlap=0,minyear=0;
+        for(auto x:mpp){
+            overlap+=x.second;
+            if(maxoverlap<overlap){
+                maxoverlap=overlap;
+                minyear=x.first;
             }
         }
-        return minYear;
+        return minyear;
     }
 };
