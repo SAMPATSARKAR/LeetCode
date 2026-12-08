@@ -105,6 +105,7 @@
 | [0477-total-hamming-distance](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0477-total-hamming-distance) |
 | [0486-predict-the-winner](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0486-predict-the-winner) |
 | [0493-reverse-pairs](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0493-reverse-pairs) |
+| [0494-target-sum](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
@@ -424,6 +425,7 @@
 | [0338-counting-bits](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0338-counting-bits) |
 | [0416-partition-equal-subset-sum](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0486-predict-the-winner](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0486-predict-the-winner) |
+| [0494-target-sum](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0509-fibonacci-number) |
 | [0646-maximum-length-of-pair-chain](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0646-maximum-length-of-pair-chain) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
@@ -528,6 +530,7 @@
 | [0078-subsets](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0131-palindrome-partitioning) |
+| [0494-target-sum](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0494-target-sum) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/SAMPATSARKAR/LeetCode/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Design
 |  |
@@ -817,4 +820,12 @@
 |  |
 | ------- |
 | [0986-interval-list-intersections](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0986-interval-list-intersections) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/SAMPATSARKAR/LeetCode/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
