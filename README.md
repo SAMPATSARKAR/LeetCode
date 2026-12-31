@@ -160,6 +160,7 @@
 | [1838-frequency-of-the-most-frequent-element](https://github.com/SAMPATSARKAR/LeetCode/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1854-maximum-population-year](https://github.com/SAMPATSARKAR/LeetCode/tree/master/1854-maximum-population-year) |
 | [1894-find-the-student-that-will-replace-the-chalk](https://github.com/SAMPATSARKAR/LeetCode/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
+| [1943-describe-the-painting](https://github.com/SAMPATSARKAR/LeetCode/tree/master/1943-describe-the-painting) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SAMPATSARKAR/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/SAMPATSARKAR/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2109-adding-spaces-to-a-string](https://github.com/SAMPATSARKAR/LeetCode/tree/master/2109-adding-spaces-to-a-string) |
@@ -211,6 +212,7 @@
 | [1400-construct-k-palindrome-strings](https://github.com/SAMPATSARKAR/LeetCode/tree/master/1400-construct-k-palindrome-strings) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/SAMPATSARKAR/LeetCode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/SAMPATSARKAR/LeetCode/tree/master/1930-unique-length-3-palindromic-subsequences) |
+| [1943-describe-the-painting](https://github.com/SAMPATSARKAR/LeetCode/tree/master/1943-describe-the-painting) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/SAMPATSARKAR/LeetCode/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/SAMPATSARKAR/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/SAMPATSARKAR/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -246,6 +248,7 @@
 | [1798-maximum-number-of-consecutive-values-you-can-make](https://github.com/SAMPATSARKAR/LeetCode/tree/master/1798-maximum-number-of-consecutive-values-you-can-make) |
 | [1833-maximum-ice-cream-bars](https://github.com/SAMPATSARKAR/LeetCode/tree/master/1833-maximum-ice-cream-bars) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/SAMPATSARKAR/LeetCode/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1943-describe-the-painting](https://github.com/SAMPATSARKAR/LeetCode/tree/master/1943-describe-the-painting) |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/SAMPATSARKAR/LeetCode/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/SAMPATSARKAR/LeetCode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2785-sort-vowels-in-a-string](https://github.com/SAMPATSARKAR/LeetCode/tree/master/2785-sort-vowels-in-a-string) |
@@ -529,6 +532,7 @@
 | [1854-maximum-population-year](https://github.com/SAMPATSARKAR/LeetCode/tree/master/1854-maximum-population-year) |
 | [1894-find-the-student-that-will-replace-the-chalk](https://github.com/SAMPATSARKAR/LeetCode/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/SAMPATSARKAR/LeetCode/tree/master/1930-unique-length-3-palindromic-subsequences) |
+| [1943-describe-the-painting](https://github.com/SAMPATSARKAR/LeetCode/tree/master/1943-describe-the-painting) |
 | [2574-left-and-right-sum-differences](https://github.com/SAMPATSARKAR/LeetCode/tree/master/2574-left-and-right-sum-differences) |
 | [3364-minimum-positive-sum-subarray](https://github.com/SAMPATSARKAR/LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
 ## Matrix
